@@ -1,3 +1,5 @@
+> [English](rtl815x-technical-manual.en.md) · [**简体中文**](rtl815x-technical-manual.md) · [繁體中文](rtl815x-technical-manual.zh-Hant.md)
+
 # RTL815x 全系列技术研究总手册
 
 > 本手册由五份独立研究文档**原样合并**而成，内容未做删减；为统一导航，各篇内标题整体下移一级。

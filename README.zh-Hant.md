@@ -11,7 +11,7 @@
 > **其他語言：**
 > [English](README.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md)
 
-一份 5489 行的技術總手冊，涵蓋 Realtek RTL815x USB 乙太網路全系列 —— 從 USB 2.0
+一份 6806 行的技術總手冊（提供簡體、英文、繁體三語版本，頂部可互跳），涵蓋 Realtek RTL815x USB 乙太網路全系列 —— 從 USB 2.0
 百兆一路到 USB 3.x 的 2.5G RTL8156 —— 外加它依據的 datasheet、Layout 指南、韌體
 工具與廠商 `r8152` 驅動。
 
@@ -24,7 +24,9 @@ RTCT／微碼層。
 
 | 路徑 | 內容 |
 |---|---|
-| `rtl815x-technical-manual.md` | 全系列總手冊，5489 行，共五篇（見下） |
+| `rtl815x-technical-manual.md` | 全系列總手冊，6806 行，共五篇（見下），三語齊全：`.md` / `.en.md` / `.zh-Hant.md` |
+| `rtl815x-technical-manual.en.md` | 總手冊英文版 |
+| `rtl815x-technical-manual.zh-Hant.md` | 總手冊繁體中文版 |
 | `references/` | 17 個檔案：datasheet、Layout 指南、電路圖、`r8152` 驅動、USB LAN 工具、韌體更新包、UEFI UNDI |
 
 ## 手冊的五篇
