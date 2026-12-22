@@ -11,7 +11,7 @@
 > **Read this in other languages:**
 > [English](README.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md)
 
-One 6,806-line technical manual (in Simplified Chinese, English, and Traditional Chinese) covering the whole Realtek RTL815x USB Ethernet
+One 6,808-line technical manual (in Simplified Chinese, English, and Traditional Chinese) covering the whole Realtek RTL815x USB Ethernet
 family — from the USB 2.0 100M parts up to the USB 3.x 2.5G RTL8156 — plus the
 datasheets, layout guides, firmware tools and the vendor `r8152` driver they were
 written from.
@@ -24,12 +24,15 @@ break in the field: descriptor formats, aggregation, checksum offload, the
 
 ## What's inside
 
-| Path | Content |
-|---|---|
-| `rtl815x-technical-manual.md` | Full series manual, 6,806 lines, five parts — three languages: `.md` (中文), `.en.md` (English), `.zh-Hant.md` (繁體中文), with cross-links at the top |
-| `rtl815x-technical-manual.en.md` | English version of the full manual |
-| `rtl815x-technical-manual.zh-Hant.md` | Traditional Chinese version of the full manual |
-| `references/` | 17 files: datasheets, layout guides, schematic, `r8152` driver, USB LAN tool, firmware updater, UEFI UNDI |
+The full series manual, 6,808 lines in five parts, is available in three languages. Click a language to open it:
+
+| Manual (lines) | 简体中文 | English | 繁體中文 |
+|---|---|---|---|
+| RTL815x technical manual — full series, five parts (6,808) | [简体中文](rtl815x-technical-manual.md) | [English](rtl815x-technical-manual.en.md) | [繁體中文](rtl815x-technical-manual.zh-Hant.md) |
+
+The bare `.md` is 简体中文, `.en.md` is English and `.zh-Hant.md` is 繁體中文; every file carries cross-links to the other two at the top.
+
+`references/` holds 17 files: datasheets, layout guides, schematic, the `r8152` driver, USB LAN tool, firmware updater and UEFI UNDI.
 
 ## The five parts of the manual
 
